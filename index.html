@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Venus Boutique | Afghani Traditional Exports</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #1a1a1a;
+      color: #f5f5f5;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, #b8860b, #000);
+      color: white;
+      padding: 25px 10%;
+      text-align: center;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.5);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      letter-spacing: 1.5px;
+      color: #ffd700;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    /* Bigger circle logo */
+    .logo-circle {
+      width: 120px;       /* bigger width */
+      height: 120px;      /* bigger height */
+      border-radius: 50%;
+      overflow: hidden;
+      border: 4px solid #ffd700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #000;
+      box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+    }
+
+    .logo-circle img {
+      width: 80%;         /* larger logo inside circle */
+      height: auto;
+      object-fit: contain;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 25px;           /* more spacing for bigger logo */
+      flex-wrap: wrap;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1601342630317-87cf7d6b19cf?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 150px 20px;
+      position: relative;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      margin: 0 auto;
+      animation: fadeIn 2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: #ffd700;
+      text-shadow: 1px 1px 6px rgba(0,0,0,0.8);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      line-height: 1.7;
+      background-color: rgba(0,0,0,0.5);
+      display: inline-block;
+      padding: 15px 20px;
+      border-radius: 10px;
+      border: 1px solid #ffd700;
+    }
+
+    section {
+      padding: 70px 10%;
+    }
+
+    h2 {
+      text-align: center;
+      color: #ffd700;
+      margin-bottom: 25px;
+      font-size: 2.2rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .about, .services, .countries {
+      background: #111;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(255, 215, 0, 0.2);
+      padding: 50px 40px;
+      margin-bottom: 50px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .about:hover, .services:hover, .countries:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 25px rgba(255, 215, 0, 0.4);
+    }
+
+    .about p, .services p, .countries p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      text-align: center;
+      color: #eee;
+    }
+
+    .services ul {
+      list-style: none;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .services ul li {
+      font-size: 1.1rem;
+      margin: 8px 0;
+      color: #fff;
+    }
+
+    .countries-list {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .country {
+      background: #ffd700;
+      color: #111;
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.3s;
+      cursor: default;
+    }
+
+    .country:hover {
+      background: #fff5b7;
+      color: #000;
+    }
+
+    /* WhatsApp Button */
+    .whatsapp-btn {
+      display: inline-block;
+      background: #25D366;
+      color: white;
+      padding: 14px 25px;
+      border-radius: 40px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      text-decoration: none;
+      text-align: center;
+      transition: 0.3s;
+      margin: 25px auto;
+      display: block;
+      width: fit-content;
+    }
+
+    .whatsapp-btn:hover {
+      background: #1ebe5a;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.9rem;
+      border-top: 1px solid #333;
+    }
+
+    footer a {
+      color: #ffd700;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h2 {
+        font-size: 2.3rem;
+      }
+      section {
+        padding: 50px 5%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="logo-circle">
+        <img src="logo.png" alt="Venus Boutique Logo">
+      </div>
+      <h1>Venus Boutique</h1>
+    </div>
+    <p>Exporting Afghan Elegance to North America</p>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Afghan Tradition, Global Elegance</h2>
+      <p>Venus Boutique exports the finest Afghani traditional outfits from Afghanistan to the USA and Canada. 
+      We deliver authentic style, premium quality, and unbeatable prices — sharing Afghan heritage with the world.</p>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>About the Founder</h2>
+    <p>I am <strong>Ahmad Jan Azim</strong>, a 29-year-old entrepreneur passionate about connecting Afghan heritage with modern fashion. With deep experience in import and export, my goal is to bring Afghanistan’s beautiful craftsmanship to international markets — one elegant outfit at a time.</p>
+  </section>
+
+  <section class="services">
+    <h2>Our Services</h2>
+    <p>We specialize in exporting handcrafted Afghani traditional clothing and textiles worldwide:</p>
+    <ul>
+      <li>Premium Afghani dresses, shawls, and handmade embroidery</li>
+      <li>Authentic, high-quality materials from trusted artisans</li>
+      <li>Competitive wholesale and retail pricing</li>
+      <li>Reliable and fast global delivery</li>
+    </ul>
+    <a class="whatsapp-btn" href="https://wa.me/14374307624" target="_blank">💬 Talk to Us on WhatsApp</a>
+  </section>
+
+  <section class="countries">
+    <h2>We Operate In</h2>
+    <div class="countries-list">
+      <div class="country">Afghanistan 🇦🇫</div>
+      <div class="country">Canada 🇨🇦</div>
+      <div class="country">United States 🇺🇸</div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Venus Boutique | Designed by Ahmad Jan Azim | <a href="https://wa.me/14374307624" target="_blank">WhatsApp Us</a>
+  </footer>
+</body>
+</html>
